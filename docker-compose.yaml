@@ -39,7 +39,7 @@ services:
   api:
     build: ./backend
     ports:
-      - "${API_PORT}:3000"
+      - "3000:3000"
     environment:
       API_PORT: 3000
       POSTGRES_HOST: db
